@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planejador - App Disciplinas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="logoapp.png" alt="Logotipo do App Disciplinas"></a>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="planejador.html" class="atual">Planejador</a></li>
+                <li><a href="disciplinas.html">Disciplinas</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="largo">
+        <h1>Planejador de disciplinas</h1>
+        <p>Marque as disciplinas que você <strong>já concluiu</strong>. O resultado ao lado mostra
+           o que fica liberado e o que ainda está bloqueado.</p>
+
+        <div class="planejador-colunas">
+        <form id="formPlanejador">
+            <fieldset>
+                <legend>1º semestre</legend>
+                <label><input type="checkbox" value="WEB1"> Construção de Páginas Web I</label>
+                <label><input type="checkbox" value="FC"> Fundamentos da Computação</label>
+                <label><input type="checkbox" value="ING"> Inglês Técnico</label>
+                <label><input type="checkbox" value="IHC"> Interação Humano-Computador</label>
+                <label><input type="checkbox" value="LLP"> Lógica e Linguagem de Programação</label>
+            </fieldset>
+            <fieldset>
+                <legend>2º semestre</legend>
+                <label><input type="checkbox" value="BD1"> Banco de Dados I</label>
+                <label><input type="checkbox" value="WEB2"> Construção de Páginas Web II</label>
+                <label><input type="checkbox" value="ES1"> Engenharia de Software I</label>
+                <label><input type="checkbox" value="ED1"> Estrutura de Dados I</label>
+                <label><input type="checkbox" value="POO"> Linguagem de Programação Orientada a Objetos</label>
+                <label><input type="checkbox" value="WD"> Web Design</label>
+            </fieldset>
+            <fieldset>
+                <legend>3º semestre</legend>
+                <label><input type="checkbox" value="BD2"> Banco de Dados II</label>
+                <label><input type="checkbox" value="ES2"> Engenharia de Software II</label>
+                <label><input type="checkbox" value="ED2"> Estrutura de Dados II</label>
+                <label><input type="checkbox" value="EXT"> Introdução a Extensão</label>
+                <label><input type="checkbox" value="PW1"> Programação para Web I</label>
+            </fieldset>
+            <fieldset>
+                <legend>4º semestre</legend>
+                <label><input type="checkbox" value="CPE"> Computação e Práticas Extensionistas</label>
+                <label><input type="checkbox" value="PW2"> Programação para Web II</label>
+                <label><input type="checkbox" value="RED"> Redes de Computadores</label>
+                <label><input type="checkbox" value="SO"> Sistemas Operacionais</label>
+            </fieldset>
+            <fieldset>
+                <legend>5º semestre</legend>
+                <label class="optativa"><input type="checkbox" value="OPT1"> Componente Curricular Optativo I <small>(optativa)</small></label>
+                <label><input type="checkbox" value="DP"> Desenvolvimento de Projetos</label>
+                <label><input type="checkbox" value="GP"> Gestão de Projetos</label>
+                <label><input type="checkbox" value="LPT"> Leitura e Produção Textual</label>
+                <label><input type="checkbox" value="MP"> Metodologia da Pesquisa</label>
+                <label><input type="checkbox" value="PDM"> Programação para Dispositivos Móveis</label>
+                <label><input type="checkbox" value="TCC1"> Trabalho de Conclusão de Curso I</label>
+            </fieldset>
+            <fieldset>
+                <legend>6º semestre</legend>
+                <label class="optativa"><input type="checkbox" value="OPT2"> Componente Curricular Optativo II <small>(optativa)</small></label>
+                <label><input type="checkbox" value="EMP"> Empreendedorismo</label>
+                <label><input type="checkbox" value="GTI"> Governança de Tecnologia da Informação</label>
+                <label><input type="checkbox" value="IS"> Informática e Sociedade</label>
+                <label><input type="checkbox" value="PE"> Probabilidade e Estatística</label>
+                <label><input type="checkbox" value="SAS"> Segurança e Auditoria de Sistemas</label>
+                <label><input type="checkbox" value="TCC2"> Trabalho de Conclusão de Curso II</label>
+                <label><input type="checkbox" value="VVS"> Validação e Verificação de Sistemas</label>
+            </fieldset>
+        </form>
+
+        <section class="painel-resultado">
+            <h2>Resultado</h2>
+            <p id="mensagem">Marque as disciplinas ao lado para ver o resultado.</p>
+
+            <div class="grupos-resultado">
+                <div>
+                    <h3 class="liberada">✔ Liberadas (<span id="qtdLiberadas">0</span>)</h3>
+                    <ul id="listaLiberadas" class="lista-resultado"></ul>
+                </div>
+                <div>
+                    <h3 class="bloqueada">✖ Bloqueadas (<span id="qtdBloqueadas">0</span>)</h3>
+                    <ul id="listaBloqueadas" class="lista-resultado"></ul>
+                </div>
+            </div>
+        </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>App Disciplinas - Projeto Final de Construção de Páginas Web I (SSI111), IFRS Campus Porto Alegre</p>
+        <p>Desenvolvido por <strong>Matheus Medina</strong> e <strong>Henrique Trindade</strong>, 2026</p>
+        <p><small>Imagens: <a href="https://www.pexels.com/photo/students-studying-together-7683730/">RDNE Stock project</a> e <a href="https://www.pexels.com/photo/college-students-studying-and-researching-6549913/">Tima Miroshnichenko</a> (Pexels)</small></p>
+    </footer>
+</body>
+</html>

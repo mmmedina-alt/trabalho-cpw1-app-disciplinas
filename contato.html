@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - App Disciplinas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="logoapp.png" alt="Logotipo do App Disciplinas"></a>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="planejador.html">Planejador</a></li>
+                <li><a href="disciplinas.html">Disciplinas</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contato.html" class="atual">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Contato</h1>
+        <p>Tem dúvidas ou sugestões sobre o App Disciplinas? Envie uma mensagem.</p>
+
+        <form id="formContato">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+            <p><button type="submit">Enviar</button></p>
+        </form>
+        <p id="avisoContato"></p>
+
+        <h2>Endereço</h2>
+        <p>IFRS Campus Porto Alegre: Rua Coronel Vicente, 281, Centro Histórico, Porto Alegre - RS</p>
+    </main>
+
+    <footer>
+        <p>App Disciplinas - Projeto Final de Construção de Páginas Web I (SSI111), IFRS Campus Porto Alegre</p>
+        <p>Desenvolvido por <strong>Matheus Medina</strong> e <strong>Henrique Trindade</strong>, 2026</p>
+        <p><small>Imagens: <a href="https://www.pexels.com/photo/students-studying-together-7683730/">RDNE Stock project</a> e <a href="https://www.pexels.com/photo/college-students-studying-and-researching-6549913/">Tima Miroshnichenko</a> (Pexels)</small></p>
+    </footer>
+</body>
+</html>

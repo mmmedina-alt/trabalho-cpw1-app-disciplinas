@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disciplinas - App Disciplinas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="logoapp.png" alt="Logotipo do App Disciplinas"></a>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="planejador.html">Planejador</a></li>
+                <li><a href="disciplinas.html" class="atual">Disciplinas</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Disciplinas do curso</h1>
+        <p>Todas as disciplinas obrigatórias, do 1º ao 6º semestre, e os componentes optativos do curso de Tecnologia em
+           Sistemas para Internet, conforme a matriz curricular vigente a partir de 2026.
+           A carga horária aparece em horas-relógio e, entre parênteses, em horas-aula.</p>
+
+        <div class="com-menu-local">
+            <nav class="menu-local">
+                <ul>
+                    <li><a href="#sem1">1º semestre</a></li>
+                    <li><a href="#sem2">2º semestre</a></li>
+                    <li><a href="#sem3">3º semestre</a></li>
+                    <li><a href="#sem4">4º semestre</a></li>
+                    <li><a href="#sem5">5º semestre</a></li>
+                    <li><a href="#sem6">6º semestre</a></li>
+                    <li><a href="#optativas">Optativas</a></li>
+                </ul>
+            </nav>
+
+            <div>
+                <label for="busca">Buscar disciplina:</label>
+                <input type="text" id="busca" placeholder="Ex.: banco">
+                <p id="semResultado"></p>
+
+                <section id="sem1">
+                    <h2>1º semestre</h2>
+                    <article class="cartao disciplina">
+                        <h3>Construção de Páginas Web I</h3>
+                        <p><strong>Carga horária:</strong> 66h (80 h/a) · <strong>Pré-requisito:</strong> nenhum</p>
+                        <p>Histórico da Internet e da linguagem HTML, arquitetura cliente/servidor e protocolo HTTP,
+                           construção de páginas com web standards (HTML e CSS), introdução à programação com
+                           JavaScript e ferramentas para construção e publicação de sites.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Fundamentos da Computação</h3>
+                        <p><strong>Carga horária:</strong> 66h (80 h/a) · <strong>Pré-requisito:</strong> nenhum</p>
+                        <p>Histórico da informática. Sistemas de numeração. Aritmética computacional. Álgebra booleana.
+                           Circuitos lógicos. Estrutura interna do computador. Software e hardware. Tradução,
+                           compilação e interpretação.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Inglês Técnico</h3>
+                        <p><strong>Carga horária:</strong> 33h (40 h/a) · <strong>Pré-requisito:</strong> nenhum</p>
+                        <p>Leitura e compreensão de textos em inglês; vocabulário da área de informática; estruturas
+                           da gramática da língua inglesa; gêneros textuais recorrentes da área de formação.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Interação Humano-Computador</h3>
+                        <p><strong>Carga horária:</strong> 33h (40 h/a) · <strong>Pré-requisito:</strong> nenhum</p>
+                        <p>Conceitos básicos de IHC: interfaces, sistemas interativos, usuários e usabilidade.
+                           Projeto, prototipação e avaliação de interfaces. Interfaces web e novas tendências.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Lógica e Linguagem de Programação</h3>
+                        <p><strong>Carga horária:</strong> 133h (160 h/a) · <strong>Pré-requisito:</strong> nenhum</p>
+                        <p>Raciocínio lógico, pensamento computacional e fundamentos de construção de programas:
+                           variáveis, vetores, matrizes e registros; operadores e expressões; estruturas de controle;
+                           funções e procedimentos.</p>
+                    </article>
+                </section>
+
+                <section id="sem2">
+                    <h2>2º semestre</h2>
+                    <article class="cartao disciplina">
+                        <h3>Banco de Dados I</h3>
+                        <p><strong>Carga horária:</strong> 66h (80 h/a) · <strong>Pré-requisito:</strong> Lógica e Linguagem de Programação</p>
+                        <p>Modelo entidade-relacionamento (ER). Modelo relacional e mapeamento do modelo ER para o
+                           relacional. Normalização. Linguagem SQL.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Construção de Páginas Web II</h3>
+                        <p><strong>Carga horária:</strong> 66h (80 h/a) · <strong>Pré-requisitos:</strong> Lógica e Linguagem de Programação; Construção de Páginas Web I</p>
+                        <p>Manipulação dinâmica de HTML por meio do DOM. Requisições assíncronas entre cliente e
+                           servidor. Notações para transporte de dados. Introdução a frameworks de interface.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Engenharia de Software I</h3>
+                        <p><strong>Carga horária:</strong> 66h (80 h/a) · <strong>Pré-requisito:</strong> Lógica e Linguagem de Programação</p>
+                        <p>Introdução à Engenharia de Software; ciclos de vida e processos de desenvolvimento;
+                           engenharia de requisitos; introdução à análise e projeto orientado a objetos com UML;
+                           ferramentas CASE.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Estrutura de Dados I</h3>
+                        <p><strong>Carga horária:</strong> 50h (60 h/a) · <strong>Pré-requisito:</strong> Lógica e Linguagem de Programação</p>
+                        <p>Alocação estática e dinâmica de memória. Tipos abstratos de dados. Listas encadeadas e
+                           circulares. Descritores. Pilhas. Filas.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Linguagem de Programação Orientada a Objetos</h3>
+                        <p><strong>Carga horária:</strong> 66h (80 h/a) · <strong>Pré-requisito:</strong> Lógica e Linguagem de Programação</p>
+                        <p>Classes, objetos, métodos, atributos, herança e polimorfismo. Reuso, tratamento de exceções
+                           e coleções. Persistência de dados com banco de dados relacional.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Web Design</h3>
+                        <p><strong>Carga horária:</strong> 33h (40 h/a) · <strong>Pré-requisitos:</strong> Interação Humano-Computador; Construção de Páginas Web I</p>
+                        <p>Cores na web, tipografia, planejamento visual com os elementos C.R.A.P., otimização de
+                           imagens para web e frameworks JavaScript para animação e gráficos.</p>
+                    </article>
+                </section>
+
+                <section id="sem3">
+                    <h2>3º semestre</h2>
+                    <article class="cartao disciplina">
+                        <h3>Banco de Dados II</h3>
+                        <p><strong>Carga horária:</strong> 66h (80 h/a) · <strong>Pré-requisito:</strong> Banco de Dados I</p>
+                        <p>Implementação de SGBDs: recuperação de falhas, concorrência e índices. Otimização de
+                           consultas. Transações. Views. PL/SQL. Bancos NoSQL.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Engenharia de Software II</h3>
+                        <p><strong>Carga horária:</strong> 66h (80 h/a) · <strong>Pré-requisitos:</strong> Engenharia de Software I; Linguagem de Programação Orientada a Objetos</p>
+                        <p>Análise e projeto orientado a objetos com UML; arquitetura de software; reengenharia;
+                           engenharia reversa; metodologias ágeis.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Estrutura de Dados II</h3>
+                        <p><strong>Carga horária:</strong> 66h (80 h/a) · <strong>Pré-requisito:</strong> Estrutura de Dados I</p>
+                        <p>Algoritmos de ordenação e pesquisa. Estruturas não lineares (árvores e grafos).
+                           Recursividade. Tabelas de dispersão (hash).</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Introdução a Extensão</h3>
+                        <p><strong>Carga horária:</strong> 66h (80 h/a) · <strong>Pré-requisito:</strong> nenhum</p>
+                        <p>Concepções de extensão. Metodologia de extensão. Tecnologia social. Diálogos com a comunidade.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Programação para Web I</h3>
+                        <p><strong>Carga horária:</strong> 66h (80 h/a) · <strong>Pré-requisito:</strong> Linguagem de Programação Orientada a Objetos</p>
+                        <p>Programação Java voltada para web. Conexão ao banco de dados. Padrões de projeto para
+                           sistemas web em camadas (Modelo Visão Controlador).</p>
+                    </article>
+                </section>
+
+                <section id="sem4">
+                    <h2>4º semestre</h2>
+                    <article class="cartao disciplina">
+                        <h3>Computação e Práticas Extensionistas</h3>
+                        <p><strong>Carga horária:</strong> 133h (160 h/a) · <strong>Pré-requisito:</strong> Lógica e Linguagem de Programação</p>
+                        <p>Projetos de extensão de docentes da área de computação; desenvolvimento de software junto à
+                           comunidade externa; formação da comunidade externa para uso de tecnologias.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Programação para Web II</h3>
+                        <p><strong>Carga horária:</strong> 66h (80 h/a) · <strong>Pré-requisito:</strong> Programação para Web I</p>
+                        <p>Estudo sobre o desenvolvimento de componentes e arquiteturas baseadas em serviços.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Redes de Computadores</h3>
+                        <p><strong>Carga horária:</strong> 66h (80 h/a) · <strong>Pré-requisito:</strong> nenhum</p>
+                        <p>Arquiteturas de protocolos dos modelos OSI e TCP/IP. Conceitos, recursos e aplicações
+                           necessários para o funcionamento da Internet.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Sistemas Operacionais</h3>
+                        <p><strong>Carga horária:</strong> 66h (80 h/a) · <strong>Pré-requisito:</strong> nenhum</p>
+                        <p>Componentes de um sistema operacional: escalonamento e gerência de memória, disco, filas e
+                           entrada e saída. Sistema Unix. Sistemas virtualizados e em containers.</p>
+                    </article>
+                </section>
+
+                <section id="sem5">
+                    <h2>5º semestre</h2>
+                    <article class="cartao disciplina optativa">
+                        <h3>Componente Curricular Optativo I</h3>
+                        <p><strong>Carga horária:</strong> 66h (80 h/a) · <strong>Pré-requisito:</strong> nenhum</p>
+                        <p>Uma das disciplinas da lista de <a href="#optativas">optativas</a>, à escolha do estudante <span class="optativa">(optativa)</span>.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Desenvolvimento de Projetos</h3>
+                        <p><strong>Carga horária:</strong> 66h (80 h/a) · <strong>Pré-requisitos:</strong> Programação para Web I; Engenharia de Software II</p>
+                        <p>Metodologias ágeis; reuso de software; padrões de projeto; frameworks; validação de
+                           requisitos com o público demandante.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Gestão de Projetos</h3>
+                        <p><strong>Carga horária:</strong> 33h (40 h/a) · <strong>Pré-requisito:</strong> Engenharia de Software II</p>
+                        <p>O que é gerenciamento de projetos; PMI; ciclo de vida e fases do projeto; partes envolvidas;
+                           áreas de conhecimento e processos do gerenciamento de projetos.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Leitura e Produção Textual</h3>
+                        <p><strong>Carga horária:</strong> 33h (40 h/a) · <strong>Pré-requisito:</strong> nenhum</p>
+                        <p>Leitura e produção de texto acadêmico-científico em Língua Portuguesa, utilizando a
+                           linguagem científica de forma adequada.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Metodologia da Pesquisa</h3>
+                        <p><strong>Carga horária:</strong> 83h (100 h/a) · <strong>Pré-requisito:</strong> nenhum</p>
+                        <p>Fundamentos da metodologia científica, métodos e técnicas de pesquisa, etapas da pesquisa
+                           e normas ABNT para trabalhos acadêmicos.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Programação para Dispositivos Móveis</h3>
+                        <p><strong>Carga horária:</strong> 66h (80 h/a) · <strong>Pré-requisito:</strong> Programação para Web II</p>
+                        <p>Desenvolvimento de aplicativos para dispositivos móveis. Integração entre sistemas web e
+                           aplicativos móveis.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Trabalho de Conclusão de Curso I</h3>
+                        <p><strong>Carga horária:</strong> 66h (80 h/a) · <strong>Pré-requisitos:</strong> Engenharia de Software II; Programação para Web II</p>
+                        <p>Escolha do tema e do professor orientador; elaboração do referencial teórico, da
+                           metodologia e da proposta de sistema a ser desenvolvido no semestre seguinte.</p>
+                    </article>
+                </section>
+
+                <section id="sem6">
+                    <h2>6º semestre</h2>
+                    <article class="cartao disciplina optativa">
+                        <h3>Componente Curricular Optativo II</h3>
+                        <p><strong>Carga horária:</strong> 66h (80 h/a) · <strong>Pré-requisito:</strong> nenhum</p>
+                        <p>Uma das disciplinas da lista de <a href="#optativas">optativas</a>, à escolha do estudante <span class="optativa">(optativa)</span>.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Empreendedorismo</h3>
+                        <p><strong>Carga horária:</strong> 33h (40 h/a) · <strong>Pré-requisito:</strong> nenhum</p>
+                        <p>Conceito de empreendedorismo e perfil do empreendedor; identificação de oportunidades;
+                           criação de negócios, financiamento e incubadoras; plano de negócio.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Governança de Tecnologia da Informação</h3>
+                        <p><strong>Carga horária:</strong> 33h (40 h/a) · <strong>Pré-requisito:</strong> nenhum</p>
+                        <p>Conceitos de governança e boas práticas ITIL: gerenciamento de incidentes, problemas,
+                           mudanças, configuração, níveis de serviço e continuidade dos serviços de TI.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Informática e Sociedade</h3>
+                        <p><strong>Carga horária:</strong> 33h (40 h/a) · <strong>Pré-requisito:</strong> nenhum</p>
+                        <p>Atuação do tecnólogo nas relações interpessoais e étnico-raciais; políticas de inclusão;
+                           direitos humanos; educação ambiental e responsabilidade socioambiental.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Probabilidade e Estatística</h3>
+                        <p><strong>Carga horária:</strong> 33h (40 h/a) · <strong>Pré-requisito:</strong> nenhum</p>
+                        <p>População, amostra e variáveis; tabelas e gráficos; medidas de tendência central e de
+                           variabilidade; modelos de probabilidade; correlação e regressão linear simples.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Segurança e Auditoria de Sistemas</h3>
+                        <p><strong>Carga horária:</strong> 66h (80 h/a) · <strong>Pré-requisito:</strong> nenhum</p>
+                        <p>Pilares da segurança computacional, técnicas de ataque e mecanismos de defesa; análise de
+                           riscos e gestão da segurança em ambientes computacionais.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Trabalho de Conclusão de Curso II</h3>
+                        <p><strong>Carga horária:</strong> 66h (80 h/a) · <strong>Pré-requisitos:</strong> Trabalho de Conclusão de Curso I; Metodologia da Pesquisa</p>
+                        <p>Execução do projeto planejado em TCC I: desenvolvimento do sistema e de um artigo,
+                           apresentados a uma banca avaliadora.</p>
+                    </article>
+                    <article class="cartao disciplina">
+                        <h3>Validação e Verificação de Sistemas</h3>
+                        <p><strong>Carga horária:</strong> 66h (80 h/a) · <strong>Pré-requisito:</strong> Programação para Web I</p>
+                        <p>Conceitos de validação e verificação; análise estática e dinâmica; testes unitários, de
+                           componentes, de carga e de usuário; ferramentas de automação de testes.</p>
+                    </article>
+                    <p><small>No 6º semestre também ocorre o ENADE (Exame Nacional de Desempenho dos Estudantes),
+                       componente curricular obrigatório por lei, sem carga horária.</small></p>
+                </section>
+
+                <section id="optativas">
+                    <h2>Optativas</h2>
+                    <p>Componentes optativos, cursados no 5º ou 6º semestre. Todos têm 66h (80 h/a).</p>
+                    <article class="cartao disciplina optativa">
+                        <h3>Desenvolvimento Contemporâneo de Sistemas</h3>
+                        <p><strong>Pré-requisito:</strong> Lógica e Linguagem de Programação</p>
+                        <p>Estudo de novas tecnologias para o desenvolvimento de sistemas para Internet, como
+                           linguagens, frameworks, ferramentas e técnicas.</p>
+                    </article>
+                    <article class="cartao disciplina optativa">
+                        <h3>Desenvolvimento de Sistemas Acessíveis</h3>
+                        <p><strong>Pré-requisito:</strong> Construção de Páginas Web II</p>
+                        <p>Problemas de acessibilidade na web, tecnologias assistivas, acessibilidade em conteúdos
+                           e aplicações e processos de verificação de acessibilidade.</p>
+                    </article>
+                    <article class="cartao disciplina optativa">
+                        <h3>IPV6</h3>
+                        <p><strong>Pré-requisito:</strong> Redes de Computadores</p>
+                        <p>Funcionamento do protocolo IPv6, endereçamento e serviços.</p>
+                    </article>
+                    <article class="cartao disciplina optativa">
+                        <h3>Língua Brasileira de Sinais</h3>
+                        <p><strong>Pré-requisito:</strong> nenhum</p>
+                        <p>Libras do nível básico ao complexo. Português escrito como segunda língua para surdos.
+                           Dimensões históricas, sociais e culturais. Acessibilidade.</p>
+                    </article>
+                    <article class="cartao disciplina optativa">
+                        <h3>Tecnologias de Informação e Comunicação na Educação</h3>
+                        <p><strong>Pré-requisito:</strong> nenhum</p>
+                        <p>Estudo das tecnologias e dos recursos digitais que podem ser utilizados com fins educacionais.</p>
+                    </article>
+                    <article class="cartao disciplina optativa">
+                        <h3>Tópicos em Inovação</h3>
+                        <p><strong>Pré-requisito:</strong> nenhum</p>
+                        <p>O processo de inovação.</p>
+                    </article>
+                    <article class="cartao disciplina optativa">
+                        <h3>Tópicos em Inteligência Artificial</h3>
+                        <p><strong>Pré-requisito:</strong> Lógica e Linguagem de Programação</p>
+                        <p>Conceitos de Inteligência Artificial, sistemas inteligentes e de recomendação, agentes,
+                           descoberta de conhecimento, redes bayesianas e machine learning.</p>
+                    </article>
+                </section>
+
+                <p><small>Fonte: Projeto Pedagógico do Curso (PPC) de Tecnologia em Sistemas para Internet,
+                   IFRS Campus Porto Alegre. As ementas foram resumidas a partir do texto oficial.</small></p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>App Disciplinas - Projeto Final de Construção de Páginas Web I (SSI111), IFRS Campus Porto Alegre</p>
+        <p>Desenvolvido por <strong>Matheus Medina</strong> e <strong>Henrique Trindade</strong>, 2026</p>
+        <p><small>Imagens: <a href="https://www.pexels.com/photo/students-studying-together-7683730/">RDNE Stock project</a> e <a href="https://www.pexels.com/photo/college-students-studying-and-researching-6549913/">Tima Miroshnichenko</a> (Pexels)</small></p>
+    </footer>
+</body>
+</html>
