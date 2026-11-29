@@ -1,12 +1,18 @@
-/* cores */
+/*
+ * App Disciplinas - style.css
+ * O mesmo arquivo para as 5 paginas.
+ *
+ * As cores ficam todas no :root. O resto do arquivo usa var(--nome),
+ * entao pra trocar uma cor do site inteiro basta mudar aqui.
+ */
 :root {
     --fundo: #1e1e1e;
     --texto: #f2f2f2;
-    --laranja: #b35400;
+    --laranja: #b35400;  /* com texto branco da 5:1, passa no contraste */
     --cartao: #2d2d2d;
     --verde: #7ddc8a;
     --vermelho: #ff9b9b;
-    --lilas: #b9a7ff;
+    --lilas: #b9a7ff;    /* so as optativas */
 }
 
 /* base */
@@ -18,6 +24,7 @@ body {
     line-height: 1.5;
 }
 
+/* botao e campo de formulario nao herdam a fonte sozinhos */
 button,
 input,
 textarea {
@@ -34,7 +41,7 @@ main {
     padding: 20px;
 }
 
-/* cabeçalho e menu */
+/* cabecalho e menu */
 header {
     text-align: center;
     border-bottom: 2px solid var(--laranja);
@@ -67,7 +74,7 @@ header img {
     color: white;
 }
 
-/* botões */
+/* botoes */
 button,
 .botao {
     display: inline-block;
@@ -103,7 +110,10 @@ button,
     margin-top: 30px;
 }
 
-/* imagem decorativa da página sobre */
+/*
+ * Imagem decorativa da pagina Sobre: vai pelo CSS porque so enfeita.
+ * A foto da pagina Inicio e de conteudo, por isso esta no HTML com alt.
+ */
 .faixa-decorativa {
     height: 180px;
     background-image: url("img/biblioteca.jpg");
@@ -112,7 +122,7 @@ button,
     border-radius: 8px;
 }
 
-/* cartões */
+/* cartoes */
 .cartoes {
     display: flex;
     flex-wrap: wrap;
@@ -134,7 +144,7 @@ button,
     margin-top: 0;
 }
 
-/* página de disciplinas */
+/* pagina de disciplinas */
 .com-menu-local {
     display: flex;
     gap: 20px;
@@ -160,6 +170,7 @@ fieldset {
     margin-bottom: 15px;
 }
 
+/* so o planejador usa a tela mais larga, pra caber as duas colunas */
 main.largo {
     max-width: 1200px;
 }
@@ -195,6 +206,10 @@ main.largo {
     align-items: flex-start;
 }
 
+/*
+ * Altura fixa (70% da tela) com rolagem propria: o resultado fica parado
+ * no lugar enquanto o aluno rola as caixas. Antes ele descia junto.
+ */
 .planejador-colunas form,
 .painel-resultado {
     flex: 1;
@@ -224,7 +239,7 @@ span.optativa,
     color: var(--vermelho);
 }
 
-/* formulário */
+/* formulario */
 label {
     display: block;
     margin-top: 10px;
@@ -239,7 +254,7 @@ textarea {
     box-sizing: border-box;
 }
 
-/* rodapé */
+/* rodape */
 footer {
     text-align: center;
     font-size: 0.9rem;
@@ -248,13 +263,14 @@ footer {
     margin-top: 30px;
 }
 
-/* celular */
+/* celular: nao cabem duas colunas, entao uma fica embaixo da outra */
 @media (max-width: 600px) {
     .com-menu-local,
     .planejador-colunas {
         flex-direction: column;
     }
 
+    /* rolagem dentro de rolagem no celular fica ruim */
     .planejador-colunas form,
     .painel-resultado {
         height: auto;
